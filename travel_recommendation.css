@@ -17,8 +17,30 @@ nav ul li {
     margin-right: 10px; 
 }
 
+#home, #about, #contact {
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    color: #e26b6b;
+    text-decoration: none;
+}
+
+#searchInput {
+    width: 300px;
+    height: 30px;
+    border-radius: 10px;
+}
+
 .main-title {
     color: black;
+}
+
+.intro-home h1 {
+    font-size: 50px;
+}
+
+.intro-home {
+    font-family: arial;
 }
 
 .intro h1 {
@@ -67,4 +89,51 @@ nav ul li {
 .member p {
     margin: 5px;
     font-family: arial;
+}
+
+.contactUs h1 {
+    font-size: 80px;
+    font-family: arial;
+}
+
+.contactUs {
+    background-color: rgba(241, 154, 154, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    width: 550px;
+}
+
+#c-name, #c-email {
+    background-color: rgba(241, 154, 154, 0.8);
+    padding: 8px;
+    border-radius: 10px;
+    width: 380px;
+    border-color: white;
+    display:block;
+}
+
+.contact-message label {
+    display:block;
+}
+
+#contactForm textarea {
+    background-color: rgba(241, 154, 154, 0.8);
+    resize: none;
+    padding: 8px;
+    border-radius: 10px;
+    border-color: white;
+}
+
+#contactForm button {
+    padding: 10px 20px;
+    background-color: #e26b6b;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    width: 400px;
+}
+
+#contactForm button:hover {
+    background-color: #dc4343;
 }

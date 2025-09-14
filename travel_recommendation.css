@@ -31,6 +31,21 @@ nav ul li {
     border-radius: 10px;
 }
 
+#searchButton, #resetButton {
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    color: #e26b6b;
+    text-decoration: none;
+    border: none;
+    font-size: 15px;
+}
+
+#searchButton:hover, #resetButton:hover {
+    cursor: pointer;
+    font-weight: bold;
+}
+
 .main-title {
     color: black;
 }
@@ -40,7 +55,14 @@ nav ul li {
 }
 
 .intro-home {
+    background-color: rgba(241, 154, 154, 0.8);
+    font-size: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    width: 1200px;
+    justify-content: center;
     font-family: arial;
+    margin-left: 400px;
 }
 
 .intro h1 {
@@ -58,11 +80,25 @@ nav ul li {
     font-family: arial;
 }
 
+
+.team {
+    margin-top: 150px;
+    background-color: rgba(241, 154, 154, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+
+}
+
 .team h2 {
     text-align: center;
     font-size: 32px;
     margin-bottom: 30px;
     font-family: arial;
+    background-color: lightblue;
+    width: 200px;
+    border-radius: 10px;
+    justify-content: center;
+    margin-left: 888px;
 }
 
 .team-members {
@@ -101,6 +137,8 @@ nav ul li {
     padding: 20px;
     border-radius: 10px;
     width: 550px;
+    margin-left: 720px;
+    align-items: center;
 }
 
 #c-name, #c-email {
@@ -122,6 +160,7 @@ nav ul li {
     padding: 8px;
     border-radius: 10px;
     border-color: white;
+    
 }
 
 #contactForm button {
@@ -136,4 +175,16 @@ nav ul li {
 
 #contactForm button:hover {
     background-color: #dc4343;
+    font-weight: bold;
+}
+
+#results {
+    background-color: rgba(241, 154, 154, 0.8);
+    padding-left: 10px;
+    border-radius: 10px;
+    width: 380px;
+    border-color: white;
+    display: block;
+    margin-left: 825px;
+    font-family: arial;
 }

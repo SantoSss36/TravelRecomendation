@@ -1,0 +1,70 @@
+body {
+    background-image: url('https://www.thetravelteam.com/wp-content/uploads/2018/08/venice.jpg');
+    color: white;
+}
+
+nav {
+    background-color: #e26b6b;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: arial;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 10px; 
+}
+
+.main-title {
+    color: black;
+}
+
+.intro h1 {
+    font-size: 50px;
+    font-family: arial;
+}
+
+.intro p {
+    background-color: rgba(241, 154, 154, 0.8);
+    font-size: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    width: 1200px;
+    justify-content: center;
+    font-family: arial;
+}
+
+.team h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+    font-family: arial;
+}
+
+.team-members {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-family: arial;
+}
+
+.member {
+    background-color: lightblue;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    font-family: arial;
+}
+
+.member h3 {
+    margin: 10px;
+    font-size: 20px;
+    font-family: arial;
+}
+
+.member p {
+    margin: 5px;
+    font-family: arial;
+}
